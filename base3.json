@@ -1,0 +1,13 @@
+{
+	"manifestVersion": 1,
+	"name": "XrmCommunication",
+	"namespace": "Base3\\XrmCommunication",
+	"version": "5.2.0",
+	"description": "Read-only communication providers for already published XRM entities.",
+	"license": "GPL-3.0-or-later",
+	"repository": "https://github.com/ddbase3/XrmCommunication",
+	"dependencies": {
+		"CoreFoundation": ">=5.1.16",
+		"CommunicationFoundation": ">=5.4.0"
+	}
+}
